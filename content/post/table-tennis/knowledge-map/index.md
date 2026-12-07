@@ -1,7 +1,7 @@
 ---
 title: "桌球 KB 總索引：技術、器材、發接發、對手準備"
 date: 2026-08-10
-lastmod: 2026-11-10
+lastmod: 2026-12-07
 categories:
   - table-tennis
 tags:
@@ -111,12 +111,14 @@ tags:
 - [桌球找球不要用手追：正手用右髖與右肩，反手用肚臍與視線中軸](/post/table-tennis/body-aiming-for-ball/)
 - [台內球怎麼找球：反手擰拉、正手挑打與反手挑打的身體準星](/post/table-tennis/inside-table-body-aiming/)
 - [正手動力傳導：從手上爆發到全身連動](/post/table-tennis/forehand-power-transfer/)
+- [觸球瞬間的抓板與制動：從放鬆到穩定的實戰節奏](/post/table-tennis/grip-tension-and-braking/)
 
 ### 反手主線
 - [桌球找球不要用手追：正手用右髖與右肩，反手用肚臍與視線中軸](/post/table-tennis/body-aiming-for-ball/)
 - [台內球怎麼找球：反手擰拉、正手挑打與反手挑打的身體準星](/post/table-tennis/inside-table-body-aiming/)
 - [反手容易揮空怎麼辦？原因判斷與訓練方法](/post/table-tennis/backhand-whiff-fix/)
 - [反手體系該模仿誰？五種路線拆解](/post/table-tennis/backhand-models-for-amateurs/)
+- [觸球瞬間的抓板與制動：從放鬆到穩定的實戰節奏](/post/table-tennis/grip-tension-and-braking/)
 
 ### 還原與站位
 - [打完球之後要站哪？桌球還原站位動態原則](/post/table-tennis/recovery-position/)
