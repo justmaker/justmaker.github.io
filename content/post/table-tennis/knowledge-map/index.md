@@ -111,6 +111,7 @@ tags:
 - [桌球找球不要用手追：正手用右髖與右肩，反手用肚臍與視線中軸](/post/table-tennis/body-aiming-for-ball/)
 - [台內球怎麼找球：反手擰拉、正手挑打與反手挑打的身體準星](/post/table-tennis/inside-table-body-aiming/)
 - [正手動力傳導：從手上爆發到全身連動](/post/table-tennis/forehand-power-transfer/)
+- [桌球的正確屈髖：降重心、蹬轉發力與連續還原](/post/table-tennis/hip-hinge-ready-position/)
 - [觸球瞬間的抓板與制動：從放鬆到穩定的實戰節奏](/post/table-tennis/grip-tension-and-braking/)
 
 ### 反手主線
