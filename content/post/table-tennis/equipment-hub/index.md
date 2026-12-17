@@ -2,7 +2,7 @@
 title: "桌球器材 KB 統合入口：底板、膠皮、搭配與個人配置"
 description: "桌球器材知識庫的單一入口，依底板、膠皮、整拍搭配、個人現況與周邊器材分流，並說明每篇文章的維護責任。"
 date: 2026-08-20
-lastmod: 2026-11-10
+lastmod: 2026-12-17
 slug: equipment-hub
 categories:
   - table-tennis
@@ -53,6 +53,7 @@ tags:
 - [平面澀性膠皮價格區間分析](/post/table-tennis/inverted-rubber-pricing/)：價格、壽命與持有成本。
 - [膠皮配置比較：AK47、G-1／R7 Soft、T05／T19](/post/table-tennis/rubber-setup-comparison/)：三種固定情境，不代表目前貼法。
 - [膠皮厚度怎麼選：1.8、2.0 與 MAX](/post/table-tennis/rubber-sponge-thickness-g1-rakza7/)：厚度專題。
+- [膠皮硬度標示怎麼看：DHS、ESN、Butterfly 與 729](/post/table-tennis/rubber-hardness-scales/)：跨品牌比較前先確認量尺與概略體感區間。
 - [Fastarc G-1 為什麼被視為基準膠？](/post/table-tennis/fastarc-g1-universal-benchmark-rubber/)：G-1 單品專題。
 - [膠皮種類與對戰應對](/post/table-tennis/rubber-types-and-counter-tactics/)：反膠、正膠、生膠、長膠與防弧的辨識和應對。
 
